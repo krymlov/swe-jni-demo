@@ -46,7 +46,7 @@ import static org.junit.jupiter.api.Assertions.fail;
  */
 public class SwissEphEngineComparisonTest {
 
-    static final File EPHE = new File("ephe").getAbsoluteFile();
+    static final File EPHE = new File(System.getProperty("swe.ephe", "ephe")).getAbsoluteFile();
 
     static ISwissEph nativeEph;
     static ISwissEph pureJavaEph;

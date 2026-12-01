@@ -11,6 +11,7 @@
     <version>2.10.03j6f</version>
 
     <properties>
+        <swe.ephe.dir>${env.SWISSEPH_HOME}/ephe</swe.ephe.dir>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <junit-jupiter.version>6.0.3</junit-jupiter.version>
         <maven.compiler.release>8</maven.compiler.release>
@@ -102,8 +103,11 @@
                 <version>3.5.6</version>
                 <configuration>
                     <argLine>-Djava.library.path="${basedir}/libs;${java.library.path}"</argLine>
+                    <systemPropertyVariables>
+                        <swe.ephe>${swe.ephe.dir}</swe.ephe>
+                    </systemPropertyVariables>
                     <additionalClasspathElements>
-                        <additionalClasspathElement>ephe</additionalClasspathElement>
+                        <additionalClasspathElement>${swe.ephe.dir}</additionalClasspathElement>
                     </additionalClasspathElements>
                 </configuration>
             </plugin>

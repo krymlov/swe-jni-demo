@@ -10,7 +10,7 @@ public class SweMiniTest {
     void test_swe_mini() {
         SwephExp.loadSweCurrentLibrary();
         SwephExp sweph = new SwephExp();
-        sweph.swe_set_ephe_path("ephe");
+        sweph.swe_set_ephe_path(System.getProperty("swe.ephe", "ephe"));
         swe_mini(sweph, 1, 1, 2022);
     }
 }

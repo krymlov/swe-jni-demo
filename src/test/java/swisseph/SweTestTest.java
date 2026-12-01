@@ -48,7 +48,7 @@ public class SweTestTest {
             System.getenv().getOrDefault("SWISSEPH_HOME", "<SWISSEPH_HOME unset>")
                     + "/bin/swetest64.exe"); // $SWISSEPH_HOME = swisseph-2026, the reference
 
-    static final File EPHE = new File("ephe").getAbsoluteFile();
+    static final File EPHE = new File(System.getProperty("swe.ephe", "ephe")).getAbsoluteFile();
 
     @BeforeAll
     static void loadLibrary() {

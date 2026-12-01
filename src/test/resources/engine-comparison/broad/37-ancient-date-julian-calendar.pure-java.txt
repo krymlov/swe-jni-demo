@@ -1,4 +1,4 @@
--b4.4.1000 -p0 -fPL -edirE:\Github\swe-jni-demo\ephe 
+-b4.4.1000 -p0 -fPL -edirC:\Swisseph\ephe 
 date (dmy) 4.4.1000 jul.   0:00:00 TT		version 2.01.00
 UT:  2086401.482946076     delta t: 1473.459063 sec
 TT:  2086401.500000000

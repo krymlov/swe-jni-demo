@@ -87,7 +87,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 @TestMethodOrder(MethodOrderer.OrderAnnotation.class)
 public class SwissEphEnginePerformanceTest {
 
-    static final File EPHE = new File("ephe").getAbsoluteFile();
+    static final File EPHE = new File(System.getProperty("swe.ephe", "ephe")).getAbsoluteFile();
 
     /** where the seventeen {@code ref<year>.jhd} Jagannatha Hora charts live - outside this
      *  module, so {@link #jhdReferenceCharts()} self-skips if it is not there. */
@@ -125,8 +125,13 @@ public class SwissEphEnginePerformanceTest {
         }
     }
 
+    /** what the reference files show in place of {@link #EPHE}: the real path is the machine's
+     *  ({@code $SWISSEPH_HOME/ephe}), and swetest echoes it into its output */
+    static final String EPHE_SHOWN = "C:\\Swisseph\\ephe";
+
     static String run(final ISwissEph sw, final String commandLine) {
-        return SweTest.swe_test(sw, (commandLine + " -edir" + EPHE).split(" "));
+        final String out = SweTest.swe_test(sw, (commandLine + " -edir" + EPHE).split(" "));
+        return null == out ? null : out.replace(EPHE.getPath(), EPHE_SHOWN);
     }
 
     static String slug(final String label) {

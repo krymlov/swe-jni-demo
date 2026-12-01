@@ -42,7 +42,7 @@ public class SweObama {
     public static void main(String[] args) {
         SwephExp.loadSweCurrentLibrary();
         SwephExp sweph = new SwephExp();
-        sweph.swe_set_ephe_path("ephe");
+        sweph.swe_set_ephe_path(System.getProperty("swe.ephe", "ephe"));
         swe_obama(sweph);
     }
 

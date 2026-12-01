@@ -1,2 +1,2 @@
--b1.1.2000 -solecl -noncentral -n5 -edirE:\Github\swe-jni-demo\ephe 
-SwissEph file 'sepl_54.se1' not found in PATH 'E:\Github\swe-jni-demo\ephe\'
+-b1.1.2000 -solecl -noncentral -n5 -edirC:\Swisseph\ephe 
+asteroid eph. file (sepl_168.se1): jd 7929235.715052 > upper limit 7929133.500000;
