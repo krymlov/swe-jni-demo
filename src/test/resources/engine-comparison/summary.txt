@@ -1,97 +1,97 @@
 category    label                                         native ms   pure-java ms  ratio    verdict      command line
-transit     rise/set, 10 events                                1.248         3.856    3.09x  same output   -b1.1.2000 -p0 -rise -geopos8,47,0 -n10
-transit     rise/set, disc center, 10 events                   1.566         3.925    2.51x  same output   -b1.1.2000 -p0 -rise -disccenter -geopos8,47,0 -n10
-transit     rise/set, disc bottom, 10 events                   1.228         3.678    2.99x  same output   -b1.1.2000 -p0 -rise -discbottom -geopos8,47,0 -n10
-transit     rise/set, no refraction, 10 events                 1.225         3.702    3.02x  same output   -b1.1.2000 -p0 -rise -norefrac -geopos8,47,0 -n10
-transit     rise/set, hindu rising, 10 events                  1.257         4.096    3.26x  same output   -b1.1.2000 -p0 -rise -hindu -geopos8,47,0 -n10
-transit     meridian transit, 10 events                        1.237         4.278    3.46x  same output   -b1.1.2000 -p0 -metr -geopos8,47,0 -n10
-transit     lunar eclipse, 5 events                            2.832         8.466    2.99x  same output   -b1.1.2000 -lunecl -n5
-transit     lunar eclipse, penumbral, 5 events                 2.931         8.470    2.89x  same output   -b1.1.2000 -lunecl -penumbral -n5
-transit     lunar eclipse, annular-total, 5 events             3.441         9.722    2.83x  same output   -b1.1.2000 -lunecl -anntot -n5
-transit     lunar eclipse, local circumstances                 0.212         0.396    1.87x  same output   -b1.1.2000 -lunecl -how -geopos8,47,0
-transit     solar eclipse, 5 events                            4.693        15.446    3.29x  same output   -b1.1.2000 -solecl -n5
-transit     solar eclipse, total, 5 events                    15.306        52.929    3.46x  same output   -b1.1.2000 -solecl -total -n5
-transit     solar eclipse, annular, 5 events                  13.182        41.467    3.15x  same output   -b1.1.2000 -solecl -annular -n5
-transit     solar eclipse, partial, 5 events                   4.143        11.021    2.66x  same output   -b1.1.2000 -solecl -partial -n5
-transit     solar eclipse, central, 5 events                6658.945     18526.312    2.78x  same output   -b1.1.2000 -solecl -central -n5
-transit     solar eclipse, noncentral, 5 events             6682.659     18573.108    2.78x  same output   -b1.1.2000 -solecl -noncentral -n5
-transit     solar eclipse, local, 5 events                    12.872        43.708    3.40x  same output   -b1.1.2000 -solecl -local -geopos8,47,0 -n5
-transit     lunar occultation of a planet, 5 events           13.716        42.246    3.08x  same output   -b1.1.2000 -p2 -occult -n5
-transit     lunar occultation of a star, 2 events              6.130        40.393    6.59x  same output   -b1.1.2000 -pf -xfSpica -occult -n2
-transit     heliacal event 1 (first visibility)                0.211         0.223    1.06x  same output   -b1.1.2000 -p1 -hev1 -geopos8,47,0
-transit     heliacal event 2 (last visibility)                 0.231         0.183    0.79x  same output   -b1.1.2000 -p1 -hev2 -geopos8,47,0
-transit     heliacal event 3 (evening first)                   4.161        18.494    4.44x  same output   -b1.1.2000 -p1 -hev3 -geopos8,47,0
-transit     heliacal event 4 (acronychal)                      4.180        15.735    3.76x  same output   -b1.1.2000 -p1 -hev4 -geopos8,47,0
-transit     heliacal event, custom flag                        0.180         0.193    1.07x  same output   -b1.1.2000 -p1 -helflag256 -hev1 -geopos8,47,0
-jhd         ref0000.jhd (0)                                    0.672         1.067    1.59x  differs       -b4.4.0 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref0100.jhd (100)                                  0.660         0.910    1.38x  differs       -b4.4.100 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref0500.jhd (500)                                  0.575         0.874    1.52x  differs       -b4.4.500 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref1000.jhd (1000)                                 0.567         0.773    1.36x  differs       -b4.4.1000 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref1500.jhd (1500)                                 0.544         0.754    1.39x  differs       -b4.4.1500 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref1700.jhd (1700)                                 0.563         0.781    1.39x  differs       -b4.4.1700 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref1800.jhd (1800)                                 0.455         0.650    1.43x  differs       -b4.4.1800 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref1900.jhd (1900)                                 0.519         0.658    1.27x  differs       -b4.4.1900 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref1970.jhd (1970)                                 0.471         0.680    1.44x  differs       -b4.4.1970 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref1990.jhd (1990)                                 0.460         0.666    1.45x  differs       -b4.4.1990 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref2000.jhd (2000)                                 0.450         0.654    1.45x  differs       -b4.4.2000 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref2010.jhd (2010)                                 0.458         0.646    1.41x  differs       -b4.4.2010 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref2030.jhd (2030)                                 0.471         0.688    1.46x  differs       -b4.4.2030 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref2050.jhd (2050)                                 0.450         0.659    1.47x  differs       -b4.4.2050 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref2070.jhd (2070)                                 0.449         0.634    1.41x  differs       -b4.4.2070 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref2090.jhd (2090)                                 0.452         0.709    1.57x  differs       -b4.4.2090 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-jhd         ref2100.jhd (2100)                                 0.446         0.644    1.44x  differs       -b4.4.2100 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
-example     Mercury, 15 positions, 2-day steps                 0.539         0.908    1.69x  differs       -p2 -b1.12.1900 -n15 -s2
-example     ...same, comma-sep, rounded, no header             0.411         0.524    1.27x  same output   -p2 -b1.12.1900 -n15 -s2 -fTZ -roundsec -g, -head
-example     asteroid 433 Eros                                  0.590         1.489    2.52x  differs       -ps -xs433 -b1.12.1900
-example     fixed star Aldebaran                               0.308         0.317    1.03x  differs       -pf -xfAldebaran -b1.1.2000
-example     Moon-Sun angular distance, 10 days                 0.330         0.482    1.46x  same output   -p1 -d0 -b1.12.1900 -n10 -fPTl -head
-example     Saturn-Chiron midpoints, 100x5d steps              2.383         4.195    1.76x  same output   -p6 -DD -b1.12.1900 -n100 -s5 -fPTZ -head -roundmin
-example     Koch houses for a German location                  0.390         0.416    1.07x  differs       -b5.1.2002 -p -house12.05,49.50,K -ut12:30
-example     tabular ephemeris, 366 days, one row/day          37.853        41.904    1.11x  differs       -b1.1.2016 -g -fTlbR -p0123456789Dmte -hor -n366 -roundsec
-example     Sun-Mercury differential, 366 daily steps          4.548         7.244    1.59x  differs       -p2 -d0 -fJl -n366 -b1.1.1992
-example     geo vs helio Neptune, 500y in 5y steps (n=36600)     453.856       659.205    1.45x  differs       -p8 -dh8 -ftl -n36600 -b1.1.1500 -s5
-broad       ten planets, one date/time                         0.339         0.374    1.10x  differs       -b18.4.1976 -ut20:21:00 -p0123456789
-broad       all houses + planets, PLBRS format                 0.367         0.423    1.15x  differs       -b1.1.2000 -pd -fPLBRS
-broad       tabular, comma-sep, no header                      0.256         0.265    1.04x  same output   -b1.1.2000 -p0123456789 -fTZ -g, -head
-broad       Mercury, 15 positions, 2-day steps                 0.449         0.630    1.40x  differs       -b1.12.1900 -p2 -n15 -s2
-broad       one row per day, 5 days, all planets               0.657         0.724    1.10x  differs       -b1.1.2016 -g -fTlbR -p0123456789Dmte -hor -n5 -roundsec
-broad       asteroids, main belt group                         2.319         6.968    3.01x  differs       -b1.1.2000 -pa -fPL
-broad       hypothetical/uranian bodies                        2.038         2.637    1.29x  differs       -b1.1.2000 -ph -fPL
-broad       planets + main asteroids                           0.466         1.117    2.40x  differs       -b1.1.2000 -pp -fPL
-broad       single numbered asteroid by index                  0.273         0.290    1.06x  differs       -b1.1.2000 -pz -xz1 -fPL
-broad       single numbered planetoid by index                 0.292         0.183    0.63x  differs       -b1.1.2000 -pv -xv9501 -fPL
-broad       sidereal Lahiri, true positions                    0.253         0.333    1.32x  differs       -b1.1.2000 -p0123456789 -sid1 -true -fPl
-broad       sidereal True Chitrapaksha                         0.326         1.541    4.72x  differs       -b1.1.2000 -p0123456789 -sid27 -fPl
-broad       sidereal Lahiri, one body                          0.311         0.281    0.90x  differs       -b1.1.2000 -pb -sid1 -fPl
-broad       heliocentric                                       0.211         0.259    1.23x  differs       -b1.1.2000 -p2 -hel -fPl
-broad       J2000 frame                                        0.262         0.252    0.96x  differs       -b1.1.2000 -p2 -j2000 -fPl
-broad       no nutation                                        0.230         0.227    0.98x  differs       -b1.1.2000 -p2 -nonut -fPl
-broad       position + declination + whole-sign                0.194         0.213    1.10x  differs       -b1.1.2000 -p0 -fPaDdW
-broad       position + right ascension + Uranian house         0.212         0.212    1.00x  differs       -b1.1.2000 -p0 -fPXU
-broad       differential Moon-Sun angular distance             0.187         0.207    1.11x  differs       -b1.1.2000 -p1 -d0 -fPTl
-broad       Saturn-Chiron midpoints, 5x5d steps                0.359         0.425    1.19x  differs       -b1.12.1900 -p6 -DD -n5 -s5 -fPTZ -roundmin
-broad       fixed star Aldebaran, full format                  0.200         0.270    1.35x  differs       -b1.1.2000 -pf -xfAldebaran -fPLBR
-broad       asteroid 433 Eros, full format                     0.458         1.337    2.92x  differs       -b1.1.2000 -ps -xs433 -fPLBR
-broad       barycentric                                        0.176         0.181    1.03x  differs       -b1.1.2000 -p0 -bary -fPL
-broad       topocentric                                        0.181         0.194    1.07x  differs       -b1.1.2000 -p0 -topo8,47,0 -fPL
-broad       Moshier ephemeris                                  0.038         0.170    4.44x  differs       -b1.1.2000 -p0 -emos -fPL
-broad       Swiss ephemeris (explicit)                         0.180         0.220    1.22x  differs       -b1.1.2000 -p0 -eswe -fPL
-broad       ICRS frame                                         0.205         0.218    1.06x  differs       -b1.1.2000 -p0 -icrs -fPL
-broad       no aberration                                      0.184         0.226    1.22x  differs       -b1.1.2000 -p0 -noaberr -fPL
-broad       no light deflection                                0.200         0.265    1.33x  differs       -b1.1.2000 -p0 -nodefl -fPL
-broad       with speed                                         0.224         0.251    1.12x  differs       -b1.1.2000 -p0 -speed -fPLS
-broad       without speed                                      0.176         0.192    1.09x  differs       -b1.1.2000 -p0 -nospeed -fPL
-broad       Placidus houses + G/g/j auxiliary columns          0.394         0.727    1.84x  differs       -b1.1.2000 -p0 -house8,47,P -ut12:00 -fPGgj
-broad       whole sign houses                                  0.410         0.408    0.99x  differs       -b1.1.2000 -p0 -house8,47,W -ut12:00
-broad       36 Gauquelin sectors                               0.210         0.245    1.17x  differs       -b1.1.2000 -p0 -house8,47,G -fPGgj
-broad       Meridian/axial-rotation houses                     0.195         0.224    1.15x  differs       -b1.1.2000 -p0 -hsyX -house8,47 -fPGgj
-broad       absolute julian day input                          0.173         0.188    1.08x  differs       -bj2451545.0 -p0 -fPL
-broad       ancient date, Julian calendar                      0.292         0.311    1.07x  differs       -b4.4.1000 -p0 -fPL
-broad       ancient date, proleptic Gregorian                  0.293         0.320    1.09x  differs       -b4.4.1000greg -p0 -fPL
-broad       UTC input                                          0.185         0.197    1.07x  differs       -b1.1.2000 -p0 -fPL -utc12:00:00
-broad       LMT output with geopos                             0.182         0.194    1.06x  differs       -b1.1.2000 -p0 -lmt12:00 -geopos8,47,0 -fPL
-broad       LAT output with geopos                             0.178         0.191    1.08x  differs       -b1.1.2000 -p0 -lat -geopos8,47,0 -fPL
-broad       atmospheric pressure/temperature                   0.183         0.193    1.05x  differs       -b1.1.2000 -p0 -at1013,10 -geopos8,47,0 -fPL
-broad       observer eye conditions                            0.178         0.187    1.05x  differs       -b1.1.2000 -p0 -obs30,60 -fPL
-broad       orbital elements (native only)                     0.197           n/a        -  not ported    -b1.1.2000 -p0 -orbel
-broad       planetocentric positions (native only)             0.196           n/a        -  not ported    -b1.1.2000 -p0 -pc3 -fPL
+transit     rise/set, 10 events                                3.558         9.582    2.69x  same output   -b1.1.2000 -p0 -rise -geopos8,47,0 -n10
+transit     rise/set, disc center, 10 events                   3.540         8.477    2.39x  same output   -b1.1.2000 -p0 -rise -disccenter -geopos8,47,0 -n10
+transit     rise/set, disc bottom, 10 events                   2.264         7.610    3.36x  same output   -b1.1.2000 -p0 -rise -discbottom -geopos8,47,0 -n10
+transit     rise/set, no refraction, 10 events                 2.870         6.478    2.26x  same output   -b1.1.2000 -p0 -rise -norefrac -geopos8,47,0 -n10
+transit     rise/set, hindu rising, 10 events                  3.097         6.211    2.01x  same output   -b1.1.2000 -p0 -rise -hindu -geopos8,47,0 -n10
+transit     meridian transit, 10 events                        2.795         8.064    2.89x  same output   -b1.1.2000 -p0 -metr -geopos8,47,0 -n10
+transit     lunar eclipse, 5 events                            7.201        14.435    2.00x  same output   -b1.1.2000 -lunecl -n5
+transit     lunar eclipse, penumbral, 5 events                 6.822        15.013    2.20x  same output   -b1.1.2000 -lunecl -penumbral -n5
+transit     lunar eclipse, annular-total, 5 events             6.459        12.766    1.98x  same output   -b1.1.2000 -lunecl -anntot -n5
+transit     lunar eclipse, local circumstances                 0.873         1.741    2.00x  same output   -b1.1.2000 -lunecl -how -geopos8,47,0
+transit     solar eclipse, 5 events                            8.425        26.434    3.14x  same output   -b1.1.2000 -solecl -n5
+transit     solar eclipse, total, 5 events                    25.671        73.550    2.87x  same output   -b1.1.2000 -solecl -total -n5
+transit     solar eclipse, annular, 5 events                  23.311        50.249    2.16x  same output   -b1.1.2000 -solecl -annular -n5
+transit     solar eclipse, partial, 5 events                   5.915        14.975    2.53x  same output   -b1.1.2000 -solecl -partial -n5
+transit     solar eclipse, central, 5 events                7768.943     19725.313    2.54x  same output   -b1.1.2000 -solecl -central -n5
+transit     solar eclipse, noncentral, 5 events             8177.896     19852.657    2.43x  same output   -b1.1.2000 -solecl -noncentral -n5
+transit     solar eclipse, local, 5 events                    14.853        47.572    3.20x  same output   -b1.1.2000 -solecl -local -geopos8,47,0 -n5
+transit     lunar occultation of a planet, 5 events           15.231        46.114    3.03x  differs       -b1.1.2000 -p2 -occult -n5
+transit     lunar occultation of a star, 2 events              7.267        50.690    6.98x  same output   -b1.1.2000 -pf -xfSpica -occult -n2
+transit     heliacal event 1 (first visibility)                0.281         0.379    1.35x  same output   -b1.1.2000 -p1 -hev1 -geopos8,47,0
+transit     heliacal event 2 (last visibility)                 0.284         0.307    1.08x  same output   -b1.1.2000 -p1 -hev2 -geopos8,47,0
+transit     heliacal event 3 (evening first)                   4.715        19.148    4.06x  same output   -b1.1.2000 -p1 -hev3 -geopos8,47,0
+transit     heliacal event 4 (acronychal)                      4.961        16.673    3.36x  same output   -b1.1.2000 -p1 -hev4 -geopos8,47,0
+transit     heliacal event, custom flag                        0.300         0.261    0.87x  same output   -b1.1.2000 -p1 -helflag256 -hev1 -geopos8,47,0
+jhd         ref0000.jhd (0)                                    0.835         1.588    1.90x  same output   -b4.4.0 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref0100.jhd (100)                                  0.895         1.409    1.58x  same output   -b4.4.100 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref0500.jhd (500)                                  0.831         1.173    1.41x  same output   -b4.4.500 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref1000.jhd (1000)                                 1.004         1.256    1.25x  same output   -b4.4.1000 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref1500.jhd (1500)                                 0.835         1.037    1.24x  same output   -b4.4.1500 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref1700.jhd (1700)                                 0.771         1.015    1.32x  same output   -b4.4.1700 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref1800.jhd (1800)                                 0.765         1.022    1.34x  same output   -b4.4.1800 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref1900.jhd (1900)                                 0.880         1.091    1.24x  same output   -b4.4.1900 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref1970.jhd (1970)                                 0.774         1.002    1.30x  same output   -b4.4.1970 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref1990.jhd (1990)                                 0.762         1.047    1.37x  same output   -b4.4.1990 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref2000.jhd (2000)                                 0.768         0.984    1.28x  same output   -b4.4.2000 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref2010.jhd (2010)                                 0.896         1.147    1.28x  same output   -b4.4.2010 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref2030.jhd (2030)                                 0.833         1.179    1.41x  same output   -b4.4.2030 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref2050.jhd (2050)                                 0.878         1.221    1.39x  same output   -b4.4.2050 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref2070.jhd (2070)                                 0.790         1.055    1.33x  same output   -b4.4.2070 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref2090.jhd (2090)                                 0.827         1.075    1.30x  same output   -b4.4.2090 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+jhd         ref2100.jhd (2100)                                 0.778         1.038    1.33x  same output   -b4.4.2100 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl
+example     Mercury, 15 positions, 2-day steps                 0.888         1.094    1.23x  same output   -p2 -b1.12.1900 -n15 -s2
+example     ...same, comma-sep, rounded, no header             0.693         0.806    1.16x  same output   -p2 -b1.12.1900 -n15 -s2 -fTZ -roundsec -g, -head
+example     asteroid 433 Eros                                  1.095         2.867    2.62x  same output   -ps -xs433 -b1.12.1900
+example     fixed star Aldebaran                               0.528         0.817    1.55x  same output   -pf -xfAldebaran -b1.1.2000
+example     Moon-Sun angular distance, 10 days                 0.620         0.778    1.26x  same output   -p1 -d0 -b1.12.1900 -n10 -fPTl -head
+example     Saturn-Chiron midpoints, 100x5d steps              2.806         5.081    1.81x  same output   -p6 -DD -b1.12.1900 -n100 -s5 -fPTZ -head -roundmin
+example     Koch houses for a German location                  0.513         0.604    1.18x  same output   -b5.1.2002 -p -house12.05,49.50,K -ut12:30
+example     tabular ephemeris, 366 days, one row/day          39.227        44.074    1.12x  same output   -b1.1.2016 -g -fTlbR -p0123456789Dmte -hor -n366 -roundsec
+example     Sun-Mercury differential, 366 daily steps          5.759         8.035    1.40x  same output   -p2 -d0 -fJl -n366 -b1.1.1992
+example     geo vs helio Neptune, 500y in 5y steps (n=36600)     510.366       686.736    1.35x  same output   -p8 -dh8 -ftl -n36600 -b1.1.1500 -s5
+broad       ten planets, one date/time                         0.560         0.595    1.06x  same output   -b18.4.1976 -ut20:21:00 -p0123456789
+broad       all houses + planets, PLBRS format                 0.616         0.681    1.11x  same output   -b1.1.2000 -pd -fPLBRS
+broad       tabular, comma-sep, no header                      0.467         0.518    1.11x  same output   -b1.1.2000 -p0123456789 -fTZ -g, -head
+broad       Mercury, 15 positions, 2-day steps                 0.670         0.885    1.32x  same output   -b1.12.1900 -p2 -n15 -s2
+broad       one row per day, 5 days, all planets               0.904         1.006    1.11x  same output   -b1.1.2016 -g -fTlbR -p0123456789Dmte -hor -n5 -roundsec
+broad       asteroids, main belt group                         3.496        11.018    3.15x  same output   -b1.1.2000 -pa -fPL
+broad       hypothetical/uranian bodies                        3.151         3.818    1.21x  same output   -b1.1.2000 -ph -fPL
+broad       planets + main asteroids                           0.850         3.694    4.35x  same output   -b1.1.2000 -pp -fPL
+broad       single numbered asteroid by index                  0.550         0.591    1.07x  same output   -b1.1.2000 -pz -xz1 -fPL
+broad       single numbered planetoid by index                 0.460         0.255    0.55x  differs       -b1.1.2000 -pv -xv9501 -fPL
+broad       sidereal Lahiri, true positions                    0.488         0.569    1.17x  same output   -b1.1.2000 -p0123456789 -sid1 -true -fPl
+broad       sidereal True Chitrapaksha                         0.573         1.724    3.01x  same output   -b1.1.2000 -p0123456789 -sid27 -fPl
+broad       sidereal Lahiri, one body                          0.327         0.285    0.87x  same output   -b1.1.2000 -pb -sid1 -fPl
+broad       heliocentric                                       0.435         0.480    1.10x  same output   -b1.1.2000 -p2 -hel -fPl
+broad       J2000 frame                                        0.509         0.497    0.98x  same output   -b1.1.2000 -p2 -j2000 -fPl
+broad       no nutation                                        0.457         0.469    1.03x  same output   -b1.1.2000 -p2 -nonut -fPl
+broad       position + declination + whole-sign                0.481         0.503    1.05x  same output   -b1.1.2000 -p0 -fPaDdW
+broad       position + right ascension + Uranian house         0.447         0.475    1.06x  same output   -b1.1.2000 -p0 -fPXU
+broad       differential Moon-Sun angular distance             0.431         0.456    1.06x  same output   -b1.1.2000 -p1 -d0 -fPTl
+broad       Saturn-Chiron midpoints, 5x5d steps                0.597         0.647    1.08x  same output   -b1.12.1900 -p6 -DD -n5 -s5 -fPTZ -roundmin
+broad       fixed star Aldebaran, full format                  0.436         0.503    1.16x  same output   -b1.1.2000 -pf -xfAldebaran -fPLBR
+broad       asteroid 433 Eros, full format                     0.949         1.943    2.05x  same output   -b1.1.2000 -ps -xs433 -fPLBR
+broad       barycentric                                        0.409         0.440    1.07x  same output   -b1.1.2000 -p0 -bary -fPL
+broad       topocentric                                        0.437         0.453    1.04x  same output   -b1.1.2000 -p0 -topo8,47,0 -fPL
+broad       Moshier ephemeris                                  0.038         0.170    4.43x  same output   -b1.1.2000 -p0 -emos -fPL
+broad       Swiss ephemeris (explicit)                         0.397         0.431    1.09x  same output   -b1.1.2000 -p0 -eswe -fPL
+broad       ICRS frame                                         0.391         0.421    1.08x  same output   -b1.1.2000 -p0 -icrs -fPL
+broad       no aberration                                      0.388         0.413    1.06x  same output   -b1.1.2000 -p0 -noaberr -fPL
+broad       no light deflection                                0.383         0.414    1.08x  same output   -b1.1.2000 -p0 -nodefl -fPL
+broad       with speed                                         0.387         0.421    1.09x  same output   -b1.1.2000 -p0 -speed -fPLS
+broad       without speed                                      0.385         0.414    1.08x  same output   -b1.1.2000 -p0 -nospeed -fPL
+broad       Placidus houses + G/g/j auxiliary columns          0.605         0.880    1.45x  same output   -b1.1.2000 -p0 -house8,47,P -ut12:00 -fPGgj
+broad       whole sign houses                                  0.561         0.604    1.08x  same output   -b1.1.2000 -p0 -house8,47,W -ut12:00
+broad       36 Gauquelin sectors                               0.409         0.468    1.14x  same output   -b1.1.2000 -p0 -house8,47,G -fPGgj
+broad       Meridian/axial-rotation houses                     0.403         0.444    1.10x  same output   -b1.1.2000 -p0 -hsyX -house8,47 -fPGgj
+broad       absolute julian day input                          0.374         0.399    1.07x  same output   -bj2451545.0 -p0 -fPL
+broad       ancient date, Julian calendar                      0.378         0.407    1.08x  same output   -b4.4.1000 -p0 -fPL
+broad       ancient date, proleptic Gregorian                  0.375         0.399    1.06x  same output   -b4.4.1000greg -p0 -fPL
+broad       UTC input                                          0.379         0.407    1.07x  same output   -b1.1.2000 -p0 -fPL -utc12:00:00
+broad       LMT output with geopos                             0.385         0.409    1.06x  same output   -b1.1.2000 -p0 -lmt12:00 -geopos8,47,0 -fPL
+broad       LAT output with geopos                             0.380         0.405    1.07x  same output   -b1.1.2000 -p0 -lat -geopos8,47,0 -fPL
+broad       atmospheric pressure/temperature                   0.380         0.404    1.06x  same output   -b1.1.2000 -p0 -at1013,10 -geopos8,47,0 -fPL
+broad       observer eye conditions                            0.376         0.399    1.06x  same output   -b1.1.2000 -p0 -obs30,60 -fPL
+broad       orbital elements (native only)                     0.400           n/a        -  not ported    -b1.1.2000 -p0 -orbel
+broad       planetocentric positions (native only)             0.384           n/a        -  not ported    -b1.1.2000 -p0 -pc3 -fPL

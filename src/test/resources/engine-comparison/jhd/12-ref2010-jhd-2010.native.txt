@@ -1,17 +1,17 @@
 -b4.4.2010 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl -edirC:\Swisseph\ephe 
-date (dmy) 4.4.2010 greg.   12:20:40 UT		version 2.10.03
+date (dmy) 4.4.2010 greg.   12:20:40 UT		version 2.10.04
 UT:  2455291.014351852     delta t: 66.136763 sec
 TT:  2455291.015117323   ayanamsa =   24° 0'17.2422 (Lahiri)
 geo. long 81.133333, lat 16.166667, alt 0.000000
 Epsilon (m)       23°26'16.6024
 Houses system P (Placidus) for long=  81° 7'59.9988, lat=  16°10' 0.0012
-Sun              350.6191320
+Sun              350.6191319
 Moon             239.3725532
-Mercury           8.8926321
+Mercury           8.8926320
 Venus            10.6530498
-Mars             99.6292017
-Jupiter          324.0513265
-Saturn           156.2370270
+Mars             99.6292023
+Jupiter          324.0513264
+Saturn           156.2370268
 Uranus           333.5975933
 Neptune          303.8407252
 Pluto            251.4138203

@@ -1,2 +1,2 @@
 -b1.1.2000 -solecl -noncentral -n5 -edirC:\Swisseph\ephe 
-asteroid eph. file (sepl_168.se1): jd 7929235.715052 > upper limit 7929133.500000;
+planets eph. file (sepl_168.se1): JD 7929235.715052 = 29.05.16997 5:09:40 TT > upper limit JD 7929133.5 = 16.02.16997;

@@ -1091,6 +1091,12 @@ public class SweTest {
 
                 /* ecliptic position */
                 if (iflag_f >= 0) iflag = iflag_f;
+                // swe_calc(), swe_calc_pctr() and swe_fixstar*() in C clear serr on entry
+                // (sweph.c: "*serr = '\0'"), so a warning left by the SE_ECL_NUT call of the header
+                // is gone before the check below. Through JNI the C function only ever sees a fresh
+                // buffer and the bridge appends to this StringBuilder, so clear it here as C would -
+                // otherwise -jplhor printed the header's warning, which swetest64 does not.
+                serr.setLength(0);
                 if (ipl == SE_FIXSTAR) {
                     iflgret = call_swe_fixstar(star, te, iflag, x);
                     if (iflgret != ERR && strpbrk(fmt, "=")) {
@@ -1117,12 +1123,9 @@ public class SweTest {
                         else if (ipl <= SE_VESTA) ifno = 2;
                         final String fnam = sw.swe_get_current_file_data(ifno, tfstart, tfend, denum);
                         if (null != fnam && !fnam.isEmpty()) {
-                            sw.swe_revjul(tfstart[0], gregflag, jd, jt);
-                            final String sbeg = String.format(Locale.ROOT, "%d.%02d.%04d", jd[2], jd[1], jd[0]);
-                            sw.swe_revjul(tfend[0], gregflag, jd, jt);
-                            final String send = String.format(Locale.ROOT, "%d.%02d.%04d", jd[2], jd[1], jd[0]);
-                            pf("range %s: %.1f = %s to %.1f = %s de=%d\n",
-                                    fnam, tfstart[0], sbeg, tfend[0], send, denum[0]);
+                            /* dates as with -fT, calendar for each date (swetest.c 2026-11-19) */
+                            pf("range %s: %s to %s de=%d\n",
+                                    fnam, jd_and_date(tfstart[0]), jd_and_date(tfend[0]), denum[0]);
                             show_file_limit = false;
                         }
                     }
@@ -1170,6 +1173,7 @@ public class SweTest {
                     if (!serr.toString().equals(serr_save)
                             && (ipl == SE_SUN || ipl == SE_MOON || ipl <= SE_PLUTO
                             || ipl == SE_MEAN_NODE || ipl == SE_TRUE_NODE
+                            || ipl == SE_INTP_APOG || ipl == SE_INTP_PERG
                             || ipl == SE_CERES || ipl == SE_PALLAS || ipl == SE_JUNO || ipl == SE_VESTA
                             || ipl == SE_CHIRON || ipl == SE_PHOLUS || ipl == SE_CUPIDO
                             || (ipl > SE_FICT_OFFSET_1 && ipl <= SE_FICT_MAX)
@@ -2657,6 +2661,34 @@ public class SweTest {
             default:
                 return -2;
         }
+    }
+
+    /**
+     * {@code jd_and_date()} of swetest.c (added there 2026-11-19, for {@code -lim}):
+     * "JD 1940207.5 = 01.01.0600j" - the Julian day, and the date as {@code -fT} prints it,
+     * Julian or Gregorian calendar for each date (before or from 15.10.1582), the time only if
+     * not 0h.
+     */
+    static String jd_and_date(double tjd) {
+        final StringBuilder s = new StringBuilder();
+        if (Math.abs(tjd * 10 - Math.floor(tjd * 10 + 0.5)) < 1e-6)
+            s.append(cformat("JD %.1f = ", tjd));
+        else
+            s.append(cformat("JD %.6f = ", tjd));
+        final int gflag = tjd < 2299160.5 ? SE_JUL_CAL : SE_GREG_CAL;
+        final int[] ymd = new int[3];
+        final double[] hour = new double[1];
+        sw.swe_revjul(tjd, gflag, ymd, hour);
+        s.append(cformat("%02d.%02d.%04d", ymd[2], ymd[1], ymd[0]));
+        if (gflag == SE_JUL_CAL) s.append('j');
+        if (hour[0] != 0) {
+            final int[] hms = new int[3];
+            final double[] dsecfr = new double[1];
+            final int[] isgn = new int[1];
+            sw.swe_split_deg(hour[0], SE_SPLIT_DEG_ROUND_SEC, hms, dsecfr, isgn);
+            s.append(cformat(" %d:%02d:%02d TT", hms[0], hms[1], hms[2]));
+        }
+        return s.toString();
     }
 
     static int call_swe_fixstar(String star, double te, int iflag, double[] x) {

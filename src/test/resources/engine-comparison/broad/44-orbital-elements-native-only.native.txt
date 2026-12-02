@@ -1,9 +1,9 @@
 -b1.1.2000 -p0 -orbel -edirC:\Swisseph\ephe 
-date (dmy) 1.1.2000 greg.   0:00:00 TT		version 2.10.03
+date (dmy) 1.1.2000 greg.   0:00:00 TT		version 2.10.04
 UT:  2451544.499261244     delta t: 63.828499 sec
 TT:  2451544.500000000
 Epsilon (t/m)     23°26'15.6467   23°26'21.4066
 Nutation          -0° 0'13.9311   -0° 0' 5.7600
-Sun              279°51'30.4607    0° 0' 0.8266    0.983331864    1° 1' 9.7787
+Sun              279°51'30.4604    0° 0' 0.8267    0.983331865    1° 1' 9.7782
 error in swe_get_orbital_elements(): object 0 not valid
 

@@ -1,6 +1,6 @@
 -b1.12.1900 -p6 -DD -n5 -s5 -fPTZ -roundmin -edirC:\Swisseph\ephe 
-date (dmy) 1.12.1900 greg.   0:00:00 TT		version 2.10.03
-UT:  2415354.500009661     delta t: -0.834712 sec
+date (dmy) 1.12.1900 greg.   0:00:00 TT		version 2.10.04
+UT:  2415354.500009562     delta t: -0.826130 sec
 TT:  2415354.500000000
 Epsilon (t/m)     23°27'   23°27'
 Nutation           0° 0'   -0° 0'

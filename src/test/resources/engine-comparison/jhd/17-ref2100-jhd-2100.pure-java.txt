@@ -1,39 +1,39 @@
 -b4.4.2100 -ut12:20:40 -p0123456789mt -house81.133333,16.166667,P -sid1 -fPl -edirC:\Swisseph\ephe 
-date (dmy) 4.4.2100 greg.   12:20:40 UT		version 2.01.00
-UT:  2488163.014351852     delta t: 93.300579 sec
-TT:  2488163.015431719   ayanamsa =   25°15'32.1751 (Lahiri)
+date (dmy) 4.4.2100 greg.   12:20:40 UT		version 2.10.04
+UT:  2488163.014351852     delta t: 93.502739 sec
+TT:  2488163.015434059   ayanamsa =   25°15'32.1751 (Lahiri)
 geo. long 81.133333, lat 16.166667, alt 0.000000
 Epsilon (m)       23°25'34.4518
 Houses system P (Placidus) for long=  81° 7'59.9988, lat=  16°10' 0.0012
-Sun              349.5598123
-Moon             292.8064943
-Mercury          335.6477030
-Venus            30.0169969
-Mars             54.4575648
-Jupiter          173.5405391
-Saturn           178.7236502
-Uranus           355.9695900
+Sun              349.5598147
+Moon             292.8065232
+Mercury          335.6477074
+Venus            30.0169980
+Mars             54.4575661
+Jupiter          173.5405387
+Saturn           178.7236501
+Uranus           355.9695901
 Neptune          139.9427117
 Pluto             8.1112699
-mean Node        320.7269596
-true Node        321.9460931
-house  1         163.6512130
-house  2         193.4856470
-house  3         223.4587986
-house  4         253.2039907
-house  5         283.3408151
-house  6         313.9473928
-house  7         343.6512130
-house  8         13.4856470
-house  9         43.4587986
-house 10         73.2039907
-house 11         103.3408151
-house 12         133.9473928
-Ascendant        163.6512130
-MC               73.2039907
-ARMC             99.2108408
-Vertex           315.7775979
-equat. Asc.      164.7634200
-co-Asc. W.Koch   166.1886713
-co-Asc Munkasey  158.7617128
-Polar Asc.       346.1886713
+mean Node        320.7269595
+true Node        321.9460932
+house  1         163.6512152
+house  2         193.4856492
+house  3         223.4588007
+house  4         253.2039928
+house  5         283.3408173
+house  6         313.9473951
+house  7         343.6512152
+house  8         13.4856492
+house  9         43.4588007
+house 10         73.2039928
+house 11         103.3408173
+house 12         133.9473951
+Ascendant        163.6512152
+MC               73.2039928
+ARMC             99.2108431
+Vertex           315.7775938
+equat. Asc.      164.7634225
+co-Asc. W.Koch   166.1886741
+co-Asc Munkasey  158.7617138
+Polar Asc.       346.1886741
