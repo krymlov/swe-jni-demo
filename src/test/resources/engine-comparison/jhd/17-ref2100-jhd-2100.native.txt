@@ -17,23 +17,23 @@ Neptune          139.9427117
 Pluto             8.1112699
 mean Node        320.7269595
 true Node        321.9460932
-house  1         163.6512152
-house  2         193.4856492
-house  3         223.4588007
-house  4         253.2039928
-house  5         283.3408173
-house  6         313.9473951
-house  7         343.6512152
-house  8         13.4856492
-house  9         43.4588007
-house 10         73.2039928
-house 11         103.3408173
-house 12         133.9473951
-Ascendant        163.6512152
-MC               73.2039928
-ARMC             99.2108431
-Vertex           315.7775938
-equat. Asc.      164.7634225
-co-Asc. W.Koch   166.1886741
-co-Asc Munkasey  158.7617138
-Polar Asc.       346.1886741
+house  1         163.6517207
+house  2         193.4861504
+house  3         223.4592849
+house  4         253.2044751
+house  5         283.3413189
+house  6         313.9479132
+house  7         343.6517207
+house  8         13.4861504
+house  9         43.4592849
+house 10         73.2044751
+house 11         103.3413189
+house 12         133.9479132
+Ascendant        163.6517207
+MC               73.2044751
+ARMC             99.2113666
+Vertex           315.7766524
+equat. Asc.      164.7639902
+co-Asc. W.Koch   166.1893210
+co-Asc Munkasey  158.7619419
+Polar Asc.       346.1893210
