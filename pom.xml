@@ -16,6 +16,9 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <junit-jupiter.version>6.0.3</junit-jupiter.version>
         <maven.compiler.release>8</maven.compiler.release>
+        <!-- surefire runOrder=balanced keeps its statistics beside pom.xml (the location is fixed);
+             one fixed name, .surefire-stats, instead of a new .surefire-<sha1> per configuration -->
+        <surefire.runOrder.statisticsFile.checksum>stats</surefire.runOrder.statisticsFile.checksum>
     </properties>
 
     <dependencies>
@@ -122,4 +125,17 @@
             </plugin>
         </plugins>
     </build>
+    <profiles>
+        <profile>
+            <id>tmpdisk</id>
+            <activation>
+                <property>
+                    <name>env.TEMP</name>
+                </property>
+            </activation>
+            <build>
+                <directory>${env.TEMP}/libs/${project.artifactId}/target</directory>
+            </build>
+        </profile>
+    </profiles>
 </project>
